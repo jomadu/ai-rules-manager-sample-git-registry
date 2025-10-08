@@ -6,8 +6,10 @@
 - Grug no like complex code
 - Simple code good, complex code bad
 - If grug no understand, too complex
+- FIXED: Grug remember to save work often
 
 ## Grug Rule 2: Test Everything
 - Grug test before ship
 - Broken code make grug sad
 - Test save grug from angry users
+- FIXED: Grug test edge cases too
