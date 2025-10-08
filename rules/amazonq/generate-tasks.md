@@ -1,13 +1,13 @@
-# Generate Tasks Rules (Amazon Q)
+# Generate Tasks Rules v2 (Amazon Q)
 
-*Grug generate tasks for work.*
+*BREAKING CHANGE: New task generation system.*
 
-## Task Generation
-- Break big work into small tasks
-- Small tasks easier for grug brain
-- Write tasks down so grug no forget
+## Advanced Task Generation
+- Use AI to break down complex work
+- Estimate time for each task
+- Assign priority scores automatically
 
-## Task Priority
-- Important tasks first
-- Easy tasks when grug tired
-- Hard tasks when grug fresh
+## Task Templates
+- Predefined templates for common work
+- Customizable task structures
+- Integration with project management tools

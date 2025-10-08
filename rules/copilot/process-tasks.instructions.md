@@ -1,22 +1,22 @@
 ---
-description: 'Task processing instructions for GitHub Copilot'
+description: 'Advanced task processing instructions for GitHub Copilot v2'
 ---
 
-# Process Tasks Instructions
+# Process Tasks Instructions v2
 
-*Grug process tasks efficiently.*
+*BREAKING CHANGE: New task processing workflow.*
 
 ## Instructions
 
-- One task at time
-- Finish before start new
-- Mark done when complete
-- Check work before mark done
-- Ask for help if stuck
-- Learn from mistakes
+- Use smart task scheduling
+- Track dependencies automatically
+- Monitor progress continuously
+- Apply automated quality checks
+- Require peer review
+- Follow documentation standards
 
 ## Additional Guidelines
 
-- Update task status regularly
-- Document blockers and solutions
-- Review completed work
+- Implement quality gates
+- Use automated validation
+- Maintain audit trails
