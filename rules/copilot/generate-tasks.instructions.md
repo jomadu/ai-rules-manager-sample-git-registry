@@ -1,22 +1,22 @@
 ---
-description: 'Task generation instructions for GitHub Copilot'
+description: 'Advanced task generation instructions for GitHub Copilot v2'
 ---
 
-# Generate Tasks Instructions
+# Generate Tasks Instructions v2
 
-*Grug generate tasks for work.*
+*BREAKING CHANGE: New task generation system.*
 
 ## Instructions
 
-- Break big work into small tasks
-- Small tasks easier for grug brain
-- Write tasks down so grug no forget
-- Important tasks first
-- Easy tasks when grug tired
-- Hard tasks when grug fresh
+- Use AI to break down complex work
+- Estimate time for each task
+- Assign priority scores automatically
+- Use predefined templates for common work
+- Customize task structures
+- Integrate with project management tools
 
 ## Additional Guidelines
 
-- Use clear task descriptions
-- Include acceptance criteria
-- Estimate task complexity
+- Leverage automation for task creation
+- Apply consistent task categorization
+- Include dependency mapping

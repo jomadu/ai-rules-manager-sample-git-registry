@@ -1,13 +1,13 @@
-# Process Tasks Rules (Amazon Q)
+# Process Tasks Rules v2 (Amazon Q)
 
-*Grug process tasks efficiently.*
+*BREAKING CHANGE: New task processing workflow.*
 
-## Task Processing
-- One task at time
-- Finish before start new
-- Mark done when complete
+## Automated Processing
+- Smart task scheduling
+- Dependency tracking
+- Progress monitoring
 
-## Task Review
-- Check work before mark done
-- Ask for help if stuck
-- Learn from mistakes
+## Quality Gates
+- Automated quality checks
+- Peer review requirements
+- Documentation standards
